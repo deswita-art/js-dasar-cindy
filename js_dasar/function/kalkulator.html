@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Function - Kalkulator</title>
+</head>
+<body>
+  <script>
+
+        function tambah(a, b) {
+        return a + b;
+        }
+
+        function kurang(a, b) {
+        return a - b;
+        }
+
+        function kali(a, b) {
+        return a * b;
+        }
+
+        function bagi(a, b) {
+        if (b === 0) {
+            return "Error: Tidak bisa membagi dengan nol!";
+        }
+        return a / b;
+        }
+
+        const angka1 = parseFloat(prompt("Masukkan angka pertama:"));
+        const operator = prompt("Masukkan operator (+, -, *, /):");
+        const angka2 = parseFloat(prompt("Masukkan angka kedua:"));
+        let hasil;
+
+        if (operator === "+") {
+        hasil = tambah(angka1, angka2);
+        } else if (operator === "-") {
+        hasil = kurang(angka1, angka2);
+        } else if (operator === "*") {
+        hasil = kali(angka1, angka2);
+        } else if (operator === "/") {
+        hasil = bagi(angka1, angka2);
+        } else {
+        hasil = "Operator tidak valid!";
+        }
+
+        alert("Hasil: " + hasil);
+        
+  </script>
+</body>
+</html>

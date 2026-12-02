@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Array - Menghitung Nilai Rata-rata</title>
+</head>
+<body>
+  <script>
+
+        function hitungRataRata(arr) {
+        if (arr.length === 0) return 0;
+        let total = 0;
+        for (let i = 0; i < arr.length; i++) {
+            total += arr[i];
+        }
+        return total / arr.length;
+        }
+
+        const input = prompt("Masukkan angka-angka dipisahkan koma (contoh: 80.5, 90, 75.5):");
+        const dataAngka = input.split(",").map(Number);
+
+        const rataRata = hitungRataRata(dataAngka);
+        alert("Data Array: [" + dataAngka.join(", ") + "]\nNilai Rata-rata: " + rataRata.toFixed(2));
+
+  </script>
+</body>
+</html>

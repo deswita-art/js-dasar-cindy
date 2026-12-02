@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Array - Mengurutkan Angka</title>
+</head>
+<body>
+  <script>
+
+        function urutkanAngka(arr) {
+        return [...arr].sort(function (a, b) {
+            return a - b;
+        });
+        }
+
+        const input = prompt("Masukkan angka-angka dipisahkan koma (contoh: 12.5, 3.2, 45, 7.8):");
+        const dataAngka = input.split(",").map(Number);
+
+        const hasilUrut = urutkanAngka(dataAngka);
+        alert("Array Awal: [" + dataAngka.join(", ") + "]\nTerurut (Kecil ke Besar): [" + hasilUrut.join(", ") + "]");
+
+  </script>
+</body>
+</html>

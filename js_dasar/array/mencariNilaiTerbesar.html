@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Array - Mencari Nilai Terbesar</title>
+</head>
+<body>
+  <script>
+
+        function cariNilaiTerbesar(arr) {
+        if (arr.length === 0) return null;
+        let terbesar = arr[0];
+        for (let i = 1; i < arr.length; i++) {
+            if (arr[i] > terbesar) {
+            terbesar = arr[i];
+            }
+        }
+        return terbesar;
+        }
+
+        const input = prompt("Masukkan angka-angka dipisahkan koma (contoh: 10.5, 88.2, 42.1, 95.7):");
+        const dataAngka = input.split(",").map(Number);
+
+        const max = cariNilaiTerbesar(dataAngka);
+        alert("Data Array: [" + dataAngka.join(", ") + "]\nNilai Terbesar: " + max);
+        
+  </script>
+</body>
+</html>

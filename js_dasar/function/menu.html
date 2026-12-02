@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Function - Menu Aplikasi</title>
+</head>
+<body>
+  <script>
+
+        function hitungLuasSegitiga(alas, tinggi) {
+        return 0.5 * alas * tinggi;
+        }
+
+        function hitungKelilingLingkaran(jariJari) {
+        return 2 * Math.PI * jariJari;
+        }
+
+        function cekBilanganPrima(angka) {
+        if (angka <= 1) return false;
+        for (let i = 2; i <= Math.sqrt(angka); i++) {
+            if (angka % i === 0) {
+            return false;
+            }
+        }
+        return true;
+        }
+
+        const pilihan = prompt(
+        "MENU APLIKASI:\n" +
+        "1. Luas Segitiga\n" +
+        "2. Keliling Lingkaran\n" +
+        "3. Bilangan Prima\n" +
+        "Masukkan pilihan (1-3):"
+        );
+
+        if (pilihan === "1") {
+        const alas = parseFloat(prompt("Masukkan alas segitiga:"));
+        const tinggi = parseFloat(prompt("Masukkan tinggi segitiga:"));
+        alert("Luas Segitiga = " + hitungLuasSegitiga(alas, tinggi));
+        } else if (pilihan === "2") {
+        const r = parseFloat(prompt("Masukkan jari-jari lingkaran:"));
+        alert("Keliling Lingkaran = " + hitungKelilingLingkaran(r).toFixed(2));
+        } else if (pilihan === "3") {
+        const n = parseInt(prompt("Masukkan bilangan bulat:"));
+        if (cekBilanganPrima(n)) {
+            alert(n + " adalah BILANGAN PRIMA");
+        } else {
+            alert(n + " BUKAN bilangan prima");
+        }
+        } else {
+        alert("Pilihan tidak valid!");
+        }
+
+  </script>
+</body>
+</html>

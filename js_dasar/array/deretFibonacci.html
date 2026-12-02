@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Array - Deret Fibonacci</title>
+</head>
+<body>
+  <script>
+
+        function cetakFibonacci(n) {
+        const deret = [];
+        for (let i = 0; i < n; i++) {
+            if (i === 0) {
+            deret.push(0);
+            } else if (i === 1) {
+            deret.push(1);
+            } else {
+            deret.push(deret[i - 1] + deret[i - 2]);
+            }
+        }
+        console.log("Deret Fibonacci (" + n + " suku):", deret.join(", "));
+        alert("Deret Fibonacci (" + n + " suku):\n" + deret.join(", "));
+        return deret;
+        }
+
+        const n = parseInt(prompt("Masukkan jumlah suku deret Fibonacci (n):"));
+        cetakFibonacci(n);
+
+  </script>
+</body>
+</html>

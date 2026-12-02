@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+
+        // //soal nomor 1
+        // const jamMasuk = parseInt(prompt("Soal 1 - Masukkan Jam Masuk (1-12):"));
+        // const jamKeluar = parseInt(prompt("Soal 1 - Masukkan Jam Keluar (1-12):"));
+        // let lamaBekerja;
+
+        // if (jamKeluar >= jamMasuk) {
+        // lamaBekerja = jamKeluar - jamMasuk;
+        // } else {
+        // lamaBekerja = (12 - jamMasuk) + jamKeluar;
+        // }
+
+        // alert("Lama Bekerja " + lamaBekerja + " Jam");
+
+
+        // //soal nomor 2
+        // const jamMasuk = parseInt(prompt("Soal 2 - Masukkan Jam Masuk (1-12):"));
+        // const jamKeluar = parseInt(prompt("Soal 2 - Masukkan Jam Keluar (1-12):"));
+        // let lamaParkir;
+
+        // if (jamKeluar >= jamMasuk) {
+        // lamaParkir = jamKeluar - jamMasuk;
+        // } else {
+        // lamaParkir = (12 - jamMasuk) + jamKeluar;
+        // }
+
+        // let tarif;
+        // if (lamaParkir <= 2) {
+        // tarif = 1500;
+        // } else {
+        //  tarif = 1500 + (lamaParkir - 2) * 1000;
+        // }
+
+        // alert("Lama Parkir: " + lamaParkir + " Jam\nTarif Parkir: Rp " + tarif);
+
+
+        // //soal momor 3
+        // const jamMulai = parseInt(prompt("Soal 3 - Masukkan Jam Mulai (1-12):"));
+        // const menitMulai = parseInt(prompt("Soal 3 - Masukkan Menit Mulai (0-59):"));
+        // const jamSelesai = parseInt(prompt("Soal 3 - Masukkan Jam Selesai (1-12):"));
+        // const menitSelesai = parseInt(prompt("Soal 3 - Masukkan Menit Selesai (0-59):"));
+
+        // const totalMenitMulai = jamMulai * 60 + menitMulai;
+        // let totalMenitSelesai = jamSelesai * 60 + menitSelesai;
+
+        // if (totalMenitSelesai < totalMenitMulai) {
+        // totalMenitSelesai += 12 * 60;
+        // }
+
+        // const selisihMenit = totalMenitSelesai - totalMenitMulai;
+        // const lamaJam = Math.floor(selisihMenit / 60);
+        // const lamaMenit = selisihMenit % 60;
+
+        // alert("Lama (menit): " + selisihMenit + " menit\nLama (Jam, Menit): " + lamaJam + " jam " + lamaMenit + " menit");
+
+
+        // //soal nomor 4
+        // let jam = parseInt(prompt("Soal 4 - Masukkan Jam (0-23):"));
+        // let menit = parseInt(prompt("Soal 4 - Masukkan Menit (0-59):"));
+
+        // menit = menit + 1;
+        // if (menit === 60) {
+        // menit = 0;
+        // jam = jam + 1;
+        // }
+
+        // const strJam = jam < 10 ? "0" + jam : jam;
+        // const strMenit = menit < 10 ? "0" + menit : menit;
+
+        // alert("Hasil setelah dinaikkan 1 menit: " + strJam + " " + strMenit);
+
+
+        // //soal nomor 5
+        // const peserta = parseInt(prompt("Soal 5 - Masukkan jumlah peserta wisata:"));
+        // let jumlahMobil = Math.floor(peserta / 7);
+
+        // if (peserta % 7 > 0) {
+        // jumlahMobil = jumlahMobil + 1;
+        // }
+
+        // alert("Jumlah mobil yang disediakan: " + jumlahMobil);
+
+
+        // //soal nomor 6
+        // const n = parseInt(prompt("Soal 6 - Masukkan N hari yang akan datang:"));
+        // const sisa = n % 7;
+        // let namaHari = "";
+
+        // if (sisa === 0) {
+        // namaHari = "SENIN";
+        // } else if (sisa === 1) {
+        // namaHari = "SELASA";
+        // } else if (sisa === 2) {
+        // namaHari = "RABU";
+        // } else if (sisa === 3) {
+        // namaHari = "KAMIS";
+        // } else if (sisa === 4) {
+        // namaHari = "JUMAT";
+        // } else if (sisa === 5) {
+        // namaHari = "SABTU";
+        // } else if (sisa === 6) {
+        // namaHari = "MINGGU";
+        // }
+
+        // alert(n + " hari yang akan datang adalah hari: " + namaHari);
+
+
+        // //soal nomor 7
+        // const angka = parseInt(prompt("Soal 7 - Masukkan bilangan (1 - 99):"));
+        // const satuan = ["", "SATU", "DUA", "TIGA", "EMPAT", "LIMA", "ENAM", "TUJUH", "DELAPAN", "SEMBILAN"];
+        // let kalimat = "";
+
+        // if (angka < 1 || angka > 99 || isNaN(angka)) {
+        // kalimat = "Angka harus antara 1 sampai 99";
+        // } else if (angka < 10) {
+        // kalimat = satuan[angka];
+        // } else if (angka === 10) {
+        // kalimat = "SEPULUH";
+        // } else if (angka === 11) {
+        // kalimat = "SEBELAS";
+        // } else if (angka < 20) {
+        // kalimat = satuan[angka - 10] + " BELAS";
+        // } else {
+        // const puluhan = Math.floor(angka / 10);
+        // const sisaSatuan = angka % 10;
+        // if (sisaSatuan === 0) {
+        // kalimat = satuan[puluhan] + " PULUH";
+        // } else {
+        // kalimat = satuan[puluhan] + " PULUH " + satuan[sisaSatuan];
+        // }
+        // }
+
+        // alert("Output: " + kalimat);
+
+    </script>
+</body>
+</html>
